@@ -4,10 +4,10 @@
   "strategy": "value傾斜（B/P 0.4 + 益回り 0.4 + 短期反転 0.2）ロングオンリー上位分位",
   "ann_return_pct": 13.7,
   "ann_vol_pct": 15.0,
-  "sharpe": 0.94,
+  "sharpe": 0.93,
   "max_dd_pct": -28.0,
-  "cagr_pretax_pct": 13.5,
-  "cagr_aftertax_pct": 10.6,
+  "cagr_pretax_pct": 13.4,
+  "cagr_aftertax_pct": 10.5,
   "cagr_topix_pct": 9.8,
   "excess_nisa_pct": 3.7,
   "excess_taxable_pct": 0.8,
@@ -600,8 +600,8 @@
     },
     {
       "date": "2026-11",
-      "strategy": 3.543,
-      "topix": 2.551
+      "strategy": 3.522,
+      "topix": 2.536
     }
   ],
   "note": "コスト後・税近似は月次全入替前提。NISA・低回転で改善余地。生存者バイアス除去済だが過去実績は将来を保証しない。"
