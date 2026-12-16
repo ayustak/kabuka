@@ -146,21 +146,21 @@
       "weight": 0.0333
     },
     {
-      "code": "57130",
-      "name": "住友金属鉱山",
-      "score": 0.8789,
-      "value_bp": 1.296,
-      "value_ep": 0.1025,
-      "reversal_1m": 0.1006,
-      "weight": 0.0333
-    },
-    {
       "code": "72820",
       "name": "豊田合成",
       "score": 0.8788,
       "value_bp": 4.61,
       "value_ep": 0.5007,
       "reversal_1m": -0.0129,
+      "weight": 0.0333
+    },
+    {
+      "code": "57130",
+      "name": "住友金属鉱山",
+      "score": 0.8782,
+      "value_bp": 1.296,
+      "value_ep": 0.1025,
+      "reversal_1m": 0.1006,
       "weight": 0.0333
     },
     {
@@ -184,7 +184,7 @@
     {
       "code": "71810",
       "name": "かんぽ生命保険",
-      "score": 0.8763,
+      "score": 0.8756,
       "value_bp": 2.229,
       "value_ep": 0.088,
       "reversal_1m": 0.0584,
@@ -193,7 +193,7 @@
     {
       "code": "57110",
       "name": "三菱マテリアル",
-      "score": 0.8678,
+      "score": 0.8671,
       "value_bp": 1.557,
       "value_ep": 0.0853,
       "reversal_1m": 0.0946,
@@ -247,7 +247,7 @@
     {
       "code": "16050",
       "name": "ＩＮＰＥＸ",
-      "score": 0.8333,
+      "score": 0.8326,
       "value_bp": 1.262,
       "value_ep": 0.0969,
       "reversal_1m": 0.0519,
