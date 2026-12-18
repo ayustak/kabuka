@@ -6,10 +6,10 @@
   "ann_vol_pct": 15.0,
   "sharpe": 0.93,
   "max_dd_pct": -27.9,
-  "cagr_pretax_pct": 13.4,
-  "cagr_aftertax_pct": 10.5,
-  "cagr_topix_pct": 9.5,
-  "excess_nisa_pct": 3.9,
+  "cagr_pretax_pct": 13.5,
+  "cagr_aftertax_pct": 10.6,
+  "cagr_topix_pct": 9.6,
+  "excess_nisa_pct": 3.8,
   "excess_taxable_pct": 1.0,
   "cost_bps_oneway": 20.0,
   "equity_curve": [
@@ -600,8 +600,8 @@
     },
     {
       "date": "2026-11",
-      "strategy": 3.52,
-      "topix": 2.485
+      "strategy": 3.535,
+      "topix": 2.504
     }
   ],
   "note": "コスト後・税近似は月次全入替前提。NISA・低回転で改善余地。生存者バイアス除去済だが過去実績は将来を保証しない。"
