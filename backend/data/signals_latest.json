@@ -4,271 +4,271 @@
     {
       "code": "71730",
       "name": "東京きらぼしフィナンシャルグループ",
-      "score": 0.9899,
-      "value_bp": 10.2,
-      "value_ep": 1.1598,
-      "reversal_1m": 0.0852,
+      "score": 0.9896,
+      "value_bp": 10.274,
+      "value_ep": 1.1682,
+      "reversal_1m": 0.0924,
       "weight": 0.0333
     },
     {
       "code": "83770",
       "name": "ほくほくフィナンシャルグループ",
-      "score": 0.9854,
-      "value_bp": 9.08,
-      "value_ep": 0.7243,
-      "reversal_1m": 0.0754,
+      "score": 0.9868,
+      "value_bp": 9.196,
+      "value_ep": 0.7336,
+      "reversal_1m": 0.0881,
       "weight": 0.0333
     },
     {
       "code": "57060",
       "name": "三井金属",
-      "score": 0.9715,
-      "value_bp": 5.836,
-      "value_ep": 1.2881,
-      "reversal_1m": 0.0536,
-      "weight": 0.0333
-    },
-    {
-      "code": "83090",
-      "name": "三井住友トラストグループ",
-      "score": 0.9534,
-      "value_bp": 3.151,
-      "value_ep": 0.2805,
-      "reversal_1m": 0.0479,
-      "weight": 0.0333
-    },
-    {
-      "code": "87660",
-      "name": "東京海上ホールディングス",
-      "score": 0.9493,
-      "value_bp": 7.302,
-      "value_ep": 0.4736,
-      "reversal_1m": 0.0267,
+      "score": 0.9677,
+      "value_bp": 5.839,
+      "value_ep": 1.2886,
+      "reversal_1m": 0.054,
       "weight": 0.0333
     },
     {
       "code": "31100",
       "name": "日東紡績",
-      "score": 0.9436,
-      "value_bp": 2.026,
-      "value_ep": 0.4704,
-      "reversal_1m": 0.0459,
+      "score": 0.9565,
+      "value_bp": 2.075,
+      "value_ep": 0.4818,
+      "reversal_1m": 0.0699,
+      "weight": 0.0333
+    },
+    {
+      "code": "83090",
+      "name": "三井住友トラストグループ",
+      "score": 0.9523,
+      "value_bp": 3.165,
+      "value_ep": 0.2818,
+      "reversal_1m": 0.0525,
+      "weight": 0.0333
+    },
+    {
+      "code": "87660",
+      "name": "東京海上ホールディングス",
+      "score": 0.9451,
+      "value_bp": 7.309,
+      "value_ep": 0.4741,
+      "reversal_1m": 0.0277,
       "weight": 0.0333
     },
     {
       "code": "78460",
       "name": "パイロットコーポレーション",
-      "score": 0.9182,
-      "value_bp": 1.911,
-      "value_ep": 0.1441,
-      "reversal_1m": 0.0407,
-      "weight": 0.0333
-    },
-    {
-      "code": "19110",
-      "name": "住友林業",
-      "score": 0.9174,
-      "value_bp": 1.539,
-      "value_ep": 0.1616,
-      "reversal_1m": 0.0534,
-      "weight": 0.0333
-    },
-    {
-      "code": "50190",
-      "name": "出光興産",
-      "score": 0.9149,
-      "value_bp": 1.407,
-      "value_ep": 0.1192,
-      "reversal_1m": 0.1075,
-      "weight": 0.0333
-    },
-    {
-      "code": "52320",
-      "name": "住友大阪セメント",
-      "score": 0.9124,
-      "value_bp": 3.77,
-      "value_ep": 0.2139,
-      "reversal_1m": 0.0015,
-      "weight": 0.0333
-    },
-    {
-      "code": "83160",
-      "name": "三井住友フィナンシャルグループ",
-      "score": 0.8909,
-      "value_bp": 1.386,
-      "value_ep": 0.1392,
-      "reversal_1m": 0.0404,
-      "weight": 0.0333
-    },
-    {
-      "code": "22820",
-      "name": "日本ハム",
-      "score": 0.8863,
-      "value_bp": 2.809,
-      "value_ep": 0.1743,
-      "reversal_1m": -0.0072,
-      "weight": 0.0333
-    },
-    {
-      "code": "32910",
-      "name": "飯田グループホールディングス",
-      "score": 0.8858,
-      "value_bp": 1.927,
-      "value_ep": 0.1178,
-      "reversal_1m": 0.0173,
-      "weight": 0.0333
-    },
-    {
-      "code": "80530",
-      "name": "住友商事",
-      "score": 0.8797,
-      "value_bp": 2.322,
-      "value_ep": 0.2965,
-      "reversal_1m": -0.0169,
-      "weight": 0.0333
-    },
-    {
-      "code": "57130",
-      "name": "住友金属鉱山",
-      "score": 0.8779,
-      "value_bp": 1.276,
-      "value_ep": 0.1009,
-      "reversal_1m": 0.0852,
+      "score": 0.923,
+      "value_bp": 1.932,
+      "value_ep": 0.1457,
+      "reversal_1m": 0.0515,
       "weight": 0.0333
     },
     {
       "code": "58010",
       "name": "古河電気工業",
-      "score": 0.8763,
-      "value_bp": 2.845,
-      "value_ep": 0.4925,
-      "reversal_1m": -0.0245,
+      "score": 0.918,
+      "value_bp": 2.928,
+      "value_ep": 0.5067,
+      "reversal_1m": 0.0039,
+      "weight": 0.0333
+    },
+    {
+      "code": "19110",
+      "name": "住友林業",
+      "score": 0.9112,
+      "value_bp": 1.535,
+      "value_ep": 0.1612,
+      "reversal_1m": 0.051,
+      "weight": 0.0333
+    },
+    {
+      "code": "80530",
+      "name": "住友商事",
+      "score": 0.9068,
+      "value_bp": 2.364,
+      "value_ep": 0.3018,
+      "reversal_1m": 0.0009,
+      "weight": 0.0333
+    },
+    {
+      "code": "52320",
+      "name": "住友大阪セメント",
+      "score": 0.9023,
+      "value_bp": 3.754,
+      "value_ep": 0.213,
+      "reversal_1m": -0.0027,
+      "weight": 0.0333
+    },
+    {
+      "code": "50190",
+      "name": "出光興産",
+      "score": 0.902,
+      "value_bp": 1.381,
+      "value_ep": 0.117,
+      "reversal_1m": 0.0889,
+      "weight": 0.0333
+    },
+    {
+      "code": "83160",
+      "name": "三井住友フィナンシャルグループ",
+      "score": 0.8989,
+      "value_bp": 1.402,
+      "value_ep": 0.1408,
+      "reversal_1m": 0.0517,
+      "weight": 0.0333
+    },
+    {
+      "code": "32910",
+      "name": "飯田グループホールディングス",
+      "score": 0.8813,
+      "value_bp": 1.923,
+      "value_ep": 0.1175,
+      "reversal_1m": 0.0152,
+      "weight": 0.0333
+    },
+    {
+      "code": "22820",
+      "name": "日本ハム",
+      "score": 0.8748,
+      "value_bp": 2.795,
+      "value_ep": 0.1734,
+      "reversal_1m": -0.0121,
+      "weight": 0.0333
+    },
+    {
+      "code": "57130",
+      "name": "住友金属鉱山",
+      "score": 0.873,
+      "value_bp": 1.272,
+      "value_ep": 0.1006,
+      "reversal_1m": 0.082,
       "weight": 0.0333
     },
     {
       "code": "19250",
       "name": "大和ハウス工業",
-      "score": 0.8762,
-      "value_bp": 1.994,
-      "value_ep": 0.2266,
-      "reversal_1m": -0.0122,
-      "weight": 0.0333
-    },
-    {
-      "code": "22640",
-      "name": "森永乳業",
-      "score": 0.8745,
-      "value_bp": 2.754,
-      "value_ep": 0.2122,
-      "reversal_1m": -0.0184,
-      "weight": 0.0333
-    },
-    {
-      "code": "30990",
-      "name": "三越伊勢丹ホールディングス",
-      "score": 0.8705,
-      "value_bp": 1.082,
-      "value_ep": 0.1269,
-      "reversal_1m": 0.1613,
+      "score": 0.8724,
+      "value_bp": 1.995,
+      "value_ep": 0.2267,
+      "reversal_1m": -0.0116,
       "weight": 0.0333
     },
     {
       "code": "95050",
       "name": "北陸電力",
-      "score": 0.8578,
-      "value_bp": 1.975,
-      "value_ep": 0.2379,
-      "reversal_1m": -0.0232,
+      "score": 0.8686,
+      "value_bp": 1.993,
+      "value_ep": 0.2401,
+      "reversal_1m": -0.014,
       "weight": 0.0333
     },
     {
-      "code": "71810",
-      "name": "かんぽ生命保険",
-      "score": 0.8572,
-      "value_bp": 2.148,
-      "value_ep": 0.0848,
-      "reversal_1m": 0.0213,
+      "code": "30990",
+      "name": "三越伊勢丹ホールディングス",
+      "score": 0.8681,
+      "value_bp": 1.073,
+      "value_ep": 0.126,
+      "reversal_1m": 0.1536,
+      "weight": 0.0333
+    },
+    {
+      "code": "22640",
+      "name": "森永乳業",
+      "score": 0.8599,
+      "value_bp": 2.737,
+      "value_ep": 0.2109,
+      "reversal_1m": -0.0244,
       "weight": 0.0333
     },
     {
       "code": "72820",
       "name": "豊田合成",
-      "score": 0.8531,
-      "value_bp": 4.474,
-      "value_ep": 0.4859,
-      "reversal_1m": -0.0428,
+      "score": 0.8593,
+      "value_bp": 4.505,
+      "value_ep": 0.4893,
+      "reversal_1m": -0.0359,
+      "weight": 0.0333
+    },
+    {
+      "code": "71810",
+      "name": "かんぽ生命保険",
+      "score": 0.8551,
+      "value_bp": 2.15,
+      "value_ep": 0.0849,
+      "reversal_1m": 0.0225,
       "weight": 0.0333
     },
     {
       "code": "90650",
       "name": "山九",
       "score": 0.8513,
-      "value_bp": 3.693,
-      "value_ep": 0.3637,
-      "reversal_1m": -0.0415,
-      "weight": 0.0333
-    },
-    {
-      "code": "54060",
-      "name": "神戸製鋼所",
-      "score": 0.8503,
-      "value_bp": 1.607,
-      "value_ep": 0.1191,
-      "reversal_1m": -0.0061,
-      "weight": 0.0333
-    },
-    {
-      "code": "99870",
-      "name": "スズケン",
-      "score": 0.8401,
-      "value_bp": 2.067,
-      "value_ep": 0.1777,
-      "reversal_1m": -0.0326,
-      "weight": 0.0333
-    },
-    {
-      "code": "13330",
-      "name": "Ｕｍｉｏｓ",
-      "score": 0.8378,
-      "value_bp": 1.394,
-      "value_ep": 0.1246,
-      "reversal_1m": -0.0068,
-      "weight": 0.0333
-    },
-    {
-      "code": "57110",
-      "name": "三菱マテリアル",
-      "score": 0.8358,
-      "value_bp": 1.478,
-      "value_ep": 0.081,
-      "reversal_1m": 0.0429,
-      "weight": 0.0333
-    },
-    {
-      "code": "84730",
-      "name": "ＳＢＩホールディングス",
-      "score": 0.8355,
-      "value_bp": 1.04,
-      "value_ep": 0.2422,
-      "reversal_1m": 0.0297,
+      "value_bp": 3.704,
+      "value_ep": 0.3647,
+      "reversal_1m": -0.0387,
       "weight": 0.0333
     },
     {
       "code": "73800",
       "name": "十六フィナンシャルグループ",
-      "score": 0.8346,
-      "value_bp": 1.382,
-      "value_ep": 0.0754,
-      "reversal_1m": 0.0868,
+      "score": 0.8405,
+      "value_bp": 1.397,
+      "value_ep": 0.0763,
+      "reversal_1m": 0.098,
       "weight": 0.0333
     },
     {
-      "code": "16050",
-      "name": "ＩＮＰＥＸ",
-      "score": 0.8177,
-      "value_bp": 1.225,
-      "value_ep": 0.094,
-      "reversal_1m": 0.022,
+      "code": "54060",
+      "name": "神戸製鋼所",
+      "score": 0.8337,
+      "value_bp": 1.596,
+      "value_ep": 0.1183,
+      "reversal_1m": -0.0131,
+      "weight": 0.0333
+    },
+    {
+      "code": "84730",
+      "name": "ＳＢＩホールディングス",
+      "score": 0.8331,
+      "value_bp": 1.039,
+      "value_ep": 0.242,
+      "reversal_1m": 0.0291,
+      "weight": 0.0333
+    },
+    {
+      "code": "95060",
+      "name": "東北電力",
+      "score": 0.832,
+      "value_bp": 1.731,
+      "value_ep": 0.1317,
+      "reversal_1m": -0.0233,
+      "weight": 0.0333
+    },
+    {
+      "code": "57110",
+      "name": "三菱マテリアル",
+      "score": 0.8306,
+      "value_bp": 1.475,
+      "value_ep": 0.0808,
+      "reversal_1m": 0.0405,
+      "weight": 0.0333
+    },
+    {
+      "code": "95070",
+      "name": "四国電力",
+      "score": 0.8248,
+      "value_bp": 1.173,
+      "value_ep": 0.1237,
+      "reversal_1m": 0.0118,
+      "weight": 0.0333
+    },
+    {
+      "code": "13330",
+      "name": "Ｕｍｉｏｓ",
+      "score": 0.8194,
+      "value_bp": 1.384,
+      "value_ep": 0.1237,
+      "reversal_1m": -0.0141,
       "weight": 0.0333
     }
   ]
